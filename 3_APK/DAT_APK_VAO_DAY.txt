@@ -1,0 +1,5 @@
+Đặt tệp app-debug.apk vào thư mục này trước khi nộp.
+
+Cách tạo (xem README.md, mục 3.3):
+  Android Studio > Build > Build App Bundle(s) / APK(s) > Build APK(s)
+  Tệp tạo ra ở: 1_MaNguon/QuanLyNhaTro/app/build/outputs/apk/debug/app-debug.apk

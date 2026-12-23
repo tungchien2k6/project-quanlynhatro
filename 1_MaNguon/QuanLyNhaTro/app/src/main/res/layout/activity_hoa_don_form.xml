@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Phòng và kỳ hóa đơn -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:layout_marginTop="0dp"
+            android:text="Phòng và kỳ hóa đơn" />
+
+        <TextView
+            style="@style/NhanSpinner"
+            android:text="Phòng (chỉ hiện phòng đang cho thuê) *" />
+
+        <Spinner
+            android:id="@+id/spinnerPhong"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/NhanSpinner"
+                    android:text="Tháng *" />
+
+                <Spinner
+                    android:id="@+id/spinnerThang"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="8dp" />
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:hint="Năm *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtNam"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="4" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvGoiY"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:textColor="@color/mau_nhan_dam"
+            android:textSize="13sp" />
+
+        <!-- Điện -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:text="Điện" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:hint="Chỉ số cũ *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtDienCu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="7" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:hint="Chỉ số mới *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtDienMoi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="7" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Đơn giá điện (đồng/kWh) *">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtGiaDien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="9" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Nước -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:text="Nước" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:hint="Chỉ số cũ *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtNuocCu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="7" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:hint="Chỉ số mới *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtNuocMoi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="7" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Đơn giá nước (đồng/m³) *">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtGiaNuoc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="9" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Khoản khác -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:text="Tiền phòng và phí khác" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Tiền phòng (đồng) *">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTienPhong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="10" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Phí dịch vụ: rác, wifi… (đồng)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtPhiDichVu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="9" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Ghi chú">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtGhiChu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine|textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Tạm tính: cập nhật ngay khi người dùng nhập -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/be_mat"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/mau_chinh"
+            app:strokeWidth="1dp"
+            app:contentPadding="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tạm tính"
+                    android:textColor="@color/mau_chinh_dam"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTienDien"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/chu_chinh" />
+
+                <TextView
+                    android:id="@+id/tvTienNuoc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/chu_chinh" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@color/duong_ke" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="TỔNG CỘNG"
+                        android:textColor="@color/chu_chinh"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvTongTien"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/trang_thai_do"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLuu"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:text="Lưu hóa đơn" />
+    </LinearLayout>
+</ScrollView>

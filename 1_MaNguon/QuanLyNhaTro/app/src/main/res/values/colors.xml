@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bảng màu chính của ứng dụng: 3 màu #080F1B, #329DD2, #EB2F33 -->
+    <color name="mau_nen">#080F1B</color>       <!-- xanh đen: nền, thanh tiêu đề -->
+    <color name="mau_chinh">#329DD2</color>     <!-- xanh dương: màu chủ đạo, nút, tiêu đề mục -->
+    <color name="mau_nhan">#EB2F33</color>      <!-- đỏ cam: điểm nhấn, nút nổi, cảnh báo -->
+
+    <!-- Màu phụ suy ra từ 3 màu trên (độ sáng nền thẻ, đường kẻ, chữ) -->
+    <color name="be_mat">#0F1C2E</color>
+    <color name="duong_ke">#1E3148</color>
+    <color name="trang">#FFFFFF</color>
+    <color name="chu_chinh">#F2F6FA</color>
+    <color name="chu_phu">#8EA3B8</color>
+
+    <!-- Tên cũ được giữ lại để các layout không phải đổi -->
+    <color name="mau_chinh_dam">#329DD2</color>
+    <color name="mau_nhan_dam">#EB2F33</color>
+    <color name="trang_thai_xanh">#329DD2</color>
+    <color name="trang_thai_do">#EB2F33</color>
+    <color name="ic_launcher_background">#080F1B</color>
+</resources>

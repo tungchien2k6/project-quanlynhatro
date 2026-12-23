@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Giao diện tối, bảng màu 3 màu, mọi góc đều vuông -->
+    <style name="Theme.QuanLyNhaTro" parent="Theme.MaterialComponents">
+        <item name="colorPrimary">@color/mau_chinh</item>
+        <item name="colorPrimaryVariant">@color/mau_nen</item>
+        <item name="colorOnPrimary">@color/mau_nen</item>
+        <item name="colorSecondary">@color/mau_nhan</item>
+        <item name="colorSecondaryVariant">@color/mau_nhan</item>
+        <item name="colorOnSecondary">@color/trang</item>
+        <item name="colorSurface">@color/be_mat</item>
+        <item name="colorOnSurface">@color/chu_chinh</item>
+        <item name="android:colorBackground">@color/mau_nen</item>
+        <item name="colorOnBackground">@color/chu_chinh</item>
+        <item name="colorError">@color/mau_nhan</item>
+        <item name="android:statusBarColor">@color/mau_nen</item>
+        <item name="android:navigationBarColor">@color/mau_nen</item>
+        <item name="android:windowBackground">@color/mau_nen</item>
+        <item name="actionBarStyle">@style/ThanhTieuDe</item>
+        <item name="floatingActionButtonStyle">@style/NutNoi</item>
+
+        <!-- Góc vuông cho thẻ, nút, hộp thoại, ô nhập -->
+        <item name="shapeAppearanceSmallComponent">@style/HinhVuong</item>
+        <item name="shapeAppearanceMediumComponent">@style/HinhVuong</item>
+        <item name="shapeAppearanceLargeComponent">@style/HinhVuong</item>
+    </style>
+
+    <!-- Hình dạng không bo góc -->
+    <style name="HinhVuong" parent="ShapeAppearance.MaterialComponents">
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <style name="ThanhTieuDe" parent="Widget.MaterialComponents.ActionBar.Solid">
+        <item name="background">@drawable/nen_thanh_tieu_de</item>
+    </style>
+
+    <!-- Nút nổi (+): hình vuông, màu đỏ cam -->
+    <style name="NutNoi" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/mau_nhan</item>
+        <item name="tint">@color/trang</item>
+        <item name="shapeAppearanceOverlay">@style/HinhVuong</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Tiêu đề từng phần trong màn hình -->
+    <style name="TieuDeMuc">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/mau_chinh</item>
+    </style>
+
+    <!-- Ô nhập liệu dạng viền, góc vuông -->
+    <style name="ONhap" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="boxCornerRadiusTopStart">0dp</item>
+        <item name="boxCornerRadiusTopEnd">0dp</item>
+        <item name="boxCornerRadiusBottomStart">0dp</item>
+        <item name="boxCornerRadiusBottomEnd">0dp</item>
+        <item name="boxStrokeColor">@color/mau_chinh</item>
+    </style>
+
+    <!-- Nhãn phía trên Spinner -->
+    <style name="NhanSpinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/chu_phu</item>
+    </style>
+
+    <!-- Thẻ (card) trong danh sách: phẳng, viền mảnh, vuông góc -->
+    <style name="TheDanhSach" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="cardCornerRadius">0dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/be_mat</item>
+        <item name="strokeColor">@color/duong_ke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">14dp</item>
+    </style>
+
+    <!-- Nút chức năng ở trang chủ -->
+    <style name="NutChucNang" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">0dp</item>
+    </style>
+</resources>

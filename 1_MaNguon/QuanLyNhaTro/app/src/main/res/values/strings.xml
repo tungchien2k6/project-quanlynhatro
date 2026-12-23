@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quản lý nhà trọ</string>
+
+    <string name="tieu_de_khu_tro">Danh sách khu trọ</string>
+    <string name="tieu_de_them_khu">Thêm khu trọ</string>
+    <string name="tieu_de_sua_khu">Sửa khu trọ</string>
+    <string name="tieu_de_phong_tro">Phòng trọ &amp; khách thuê</string>
+    <string name="tieu_de_them_phong">Thêm phòng trọ</string>
+    <string name="tieu_de_sua_phong">Sửa phòng trọ</string>
+    <string name="tieu_de_hoa_don">Danh sách hóa đơn</string>
+    <string name="tieu_de_lap_hoa_don">Lập hóa đơn</string>
+    <string name="tieu_de_sua_hoa_don">Sửa hóa đơn</string>
+    <string name="tieu_de_chi_tiet_hoa_don">Chi tiết hóa đơn</string>
+
+    <string name="nut_luu">Lưu</string>
+    <string name="nut_huy">Hủy</string>
+    <string name="nut_xoa">Xóa</string>
+    <string name="mo_ta_them_moi">Thêm mới</string>
+    <string name="khoi_phuc_du_lieu_mau">Khôi phục dữ liệu mẫu</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_khoi_phuc"
+        android:title="@string/khoi_phuc_du_lieu_mau"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/TieuDeMuc"
+            android:layout_marginTop="0dp"
+            android:text="Thông tin phòng" />
+
+        <TextView
+            style="@style/NhanSpinner"
+            android:text="Thuộc khu trọ *" />
+
+        <Spinner
+            android:id="@+id/spinnerKhu"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Tên / số phòng * (VD: P101)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTenPhong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:hint="Diện tích (m²) *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtDienTich"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:maxLength="6" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:hint="Số người tối đa *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtSoNguoiToiDa"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="2" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ONhap"
+            android:hint="Giá thuê (đồng/tháng) *">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtGiaThue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="10" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/TieuDeMuc"
+            android:text="Khách thuê" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchDangThue"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Phòng đang có người thuê"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvGoiYTraPhong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Tắt công tắc rồi bấm Lưu để trả phòng (xóa thông tin khách hiện tại). Hóa đơn cũ vẫn được giữ."
+            android:textColor="@color/chu_phu"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layoutKhachThue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:hint="Họ tên khách thuê *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtTenKhach"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPersonName|textCapWords" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:hint="Số điện thoại *">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtSdtKhach"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="phone"
+                    android:maxLength="10" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ONhap"
+                android:hint="Số CCCD (12 số)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtCccd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="12" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/ONhap"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="3"
+                    android:hint="Ngày vào ở *">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edtNgayVao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/ONhap"
+                    android:layout_width="0dp"
+                    android:layout_weight="2"
+                    android:hint="Số người ở *">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edtSoNguoiO"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:maxLength="2" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLuu"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/nut_luu" />
+    </LinearLayout>
+</ScrollView>

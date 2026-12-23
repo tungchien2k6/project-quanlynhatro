@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Chọn kỳ hóa đơn để xem thống kê -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="4dp"
+            app:cardBackgroundColor="@color/mau_chinh"
+            app:cardCornerRadius="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnKyTruoc"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="@color/mau_nen"
+                    android:textSize="24sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kỳ hóa đơn"
+                        android:textColor="@color/mau_nen"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvKy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/mau_nen"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnKySau"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="56dp"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="@color/mau_nen"
+                    android:textSize="24sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Thống kê tiền theo kỳ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <include
+                android:id="@+id/tkPhaiThu"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/tkDaThu"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <include
+                android:id="@+id/tkConNo"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/tkChuaThanhToan"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- Thống kê phòng -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:layout_marginStart="4dp"
+            android:text="Tình trạng phòng" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <include
+                android:id="@+id/tkSoKhu"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/tkSoPhong"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <include
+                android:id="@+id/tkDaThue"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/tkPhongTrong"
+                layout="@layout/item_thong_ke"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- Chức năng chính -->
+        <TextView
+            style="@style/TieuDeMuc"
+            android:layout_marginStart="4dp"
+            android:text="Chức năng" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnKhuTro"
+            style="@style/NutChucNang"
+            android:text="Quản lý khu trọ" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPhongTro"
+            style="@style/NutChucNang"
+            android:text="Phòng trọ &amp; khách thuê" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHoaDon"
+            style="@style/NutChucNang"
+            app:backgroundTint="@color/mau_nhan"
+            android:textColor="@color/trang"
+            android:text="Hóa đơn &amp; tính tiền" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLapHoaDon"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:text="+ Lập hóa đơn mới"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="0dp"
+            app:strokeColor="@color/mau_chinh"
+            app:strokeWidth="2dp" />
+    </LinearLayout>
+</ScrollView>
